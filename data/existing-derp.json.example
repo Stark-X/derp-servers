@@ -1,0 +1,21 @@
+{
+  "derpMap": {
+    "OmitDefaultRegions": true,
+    "Regions": {
+      "900": {
+        "RegionID": 900,
+        "RegionCode": "Aliyun-cn-sz",
+        "RegionName": "深圳",
+        "Nodes": [
+          {
+            "Name": "1",
+            "RegionID": 900,
+            "HostName": "1.1.1.1",
+            "DERPPort": 8443,
+            "InsecureForTests": true
+          }
+        ]
+      }
+    }
+  }
+}
